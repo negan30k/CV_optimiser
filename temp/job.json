@@ -1,0 +1,171 @@
+{
+  "company_name": "Salesforce",
+  "title": "Machine Learning Engineer",
+  "location": "",
+  "description": "Craft and implement ML and generative AI powered features, guide architecture and development of AI, collaborate with cross-functional teams, mentor engineers, and improve engineering standards.",
+  "benefits": [
+    {
+      "benefit_type": "other",
+      "benefit_description": "Inclusive programs and initiatives such as equal pay, employee resource groups, inclusive benefits."
+    },
+    {
+      "benefit_type": "other",
+      "benefit_description": "Commitment to creating a workforce that reflects society."
+    }
+  ],
+  "tech_stack": [
+    {
+      "tech_type": "Python",
+      "tech_description": "Programming language for software engineering and ML model deployment.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "TensorFlow",
+      "tech_description": "ML framework used for building models.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "PyTorch",
+      "tech_description": "ML framework used for building models.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "SQL",
+      "tech_description": "Used for handling large datasets.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "Kubernetes",
+      "tech_description": "Distributed computing framework for handling large datasets.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "Terraform",
+      "tech_description": "Infrastructure automation tool.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "CloudFormation",
+      "tech_description": "Infrastructure automation tool.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "Elasticsearch",
+      "tech_description": "Search technology for ML applications.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "Scikit-learn",
+      "tech_description": "ML framework used for building models.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "Spark",
+      "tech_description": "Distributed computing framework for handling large datasets.",
+      "priority": "required"
+    },
+    {
+      "tech_type": "Hadoop",
+      "tech_description": "Batch data processing tool.",
+      "priority": "nice_to_have"
+    },
+    {
+      "tech_type": "Airflow",
+      "tech_description": "Batch data processing tool.",
+      "priority": "nice_to_have"
+    },
+    {
+      "tech_type": "Dagster",
+      "tech_description": "Batch data processing tool.",
+      "priority": "nice_to_have"
+    },
+    {
+      "tech_type": "Luigi",
+      "tech_description": "Batch data processing tool.",
+      "priority": "nice_to_have"
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_type": "required",
+      "requirement_description": "8+ years experience with machine learning and software engineering."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "Experience with functional or imperative programming languages: PHP, Python, Ruby, Go, C, Scala or Java."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "Built with common ML frameworks like pytorch, Keras, XGBoost, Tensorflow or Scikit-learn."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "Familiarity with search technologies like Elasticsearch and Solr."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "Strong communication skills and the ability to explain sophisticated technical concepts."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "Strong computer science fundamentals: data structures, algorithms, programming languages, distributed systems, and information retrieval."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "A bachelor\u2019s degree in Computer Science, Engineering, Statistics, Mathematics or a related field, or equivalent training, fellowship, or work experience."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "Proficient in Python, SQL, and libraries such as TensorFlow, PyTorch, or scikit-learn."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "Experience with infrastructure automation tools (e.g., Terraform, CloudFormation) and an understanding of DevOps principles."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "Ability to communicate findings to executives and multi-functional product teams."
+    },
+    {
+      "requirement_type": "required",
+      "requirement_description": "A meticulous and well versed authority in the area of MLOps including DataOps, ModelOps, CodeOps and Explainability."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Deployed production RAG pipelines."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Experience in A/B testing and experimentation."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Experience with LLM evaluation and monitoring at scale."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Experience with search or other ranking oriented ML features and systems."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Strong background in a wide range of ML approaches, from Artificial Neural Networks to Bayesian methods."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Experience with conversational AI."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Expertise in retrieval systems and search algorithms."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Familiarity with vector databases and embeddings."
+    },
+    {
+      "requirement_type": "nice_to_have",
+      "requirement_description": "Experience building batch data processing pipelines with tools like Apache Spark, SQL, Hadoop, EMR, Airflow, Dagster, or Luigi."
+    }
+  ],
+  "file_hash": "33068c3b0a3d0c050c33988701aeb5f9b732043dd8d24c0a0c24293b1840b052"
+}

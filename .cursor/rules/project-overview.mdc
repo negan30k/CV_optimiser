@@ -1,0 +1,10 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+
+# Project Rules
+
+All project specific goals listed here: [Comprehensive Project overview.pdf](mdc:docs/Comprehensive Project overview.pdf)
+This overview is important specifically for how the tool needs to be designed and developed. 

@@ -1,0 +1,125 @@
+{
+  "contact_info": {
+    "name": "Egehan Yorulmaz",
+    "email": "egehanyorulmaz@gmail.com",
+    "phone": "(872) 296 1848",
+    "location": "Chicago, IL",
+    "links": [
+      "github.com/egehanyorulmaz"
+    ]
+  },
+  "summary": "Distinguished Machine Learning Engineer with 5+ years of expertise in developing and deploying AI-driven intelligent workflows for professional services organizations. Proven track record of architecting production-grade ML systems that process millions of data points daily, including document processing pipelines handling 1000+ legal documents monthly and RAG applications analyzing 2M+ data sources. Demonstrated excellence in building reliable enterprise AI solutions that drive significant business value ($9.5M+ in project revenue) by combining on-premises infrastructure with cloud-native technologies. Advanced degree holder from University of Chicago with specialized focus on applied data science and production deployment of large language models.",
+  "experiences": [
+    {
+      "title": "Machine Learning Engineer",
+      "company": "Harbor Global",
+      "start_date": "2023-12-01T00:00:00",
+      "end_date": null,
+      "description": [
+        "Engineered and deployed a high-throughput real-time AI system processing 1,000+ monthly legal tickets, incorporating advanced ML capabilities for sentiment analysis, due date determination, and urgency assessment.",
+        "Architected and implemented an enterprise-scale RAG (Retrieval-Augmented Generation) application leveraging Generative AI to process over 2 million data sources, delivering personalized research newsletters.",
+        "Contributed to the initiative on continuous integration (CI) operations, significantly improving code quality and deployment efficiency throughout the development lifecycle."
+      ],
+      "achievements": []
+    },
+    {
+      "title": "Generative AI Capstone Advisor / Teaching Assistant",
+      "company": "University of Chicago",
+      "start_date": "2024-01-01T00:00:00",
+      "end_date": "2024-10-01T00:00:00",
+      "description": [
+        "Big Data and Cloud Platforms",
+        "Capstone Advisor on Conversational AI"
+      ],
+      "achievements": []
+    },
+    {
+      "title": "Data Engineer Intern",
+      "company": "Sony Interactive Entertainment",
+      "start_date": "2023-06-01T00:00:00",
+      "end_date": "2023-09-01T00:00:00",
+      "description": [
+        "Led the development of a robust data quality framework in collaboration with a cross-functional team, ensuring the completeness, integrity, validity, and timeliness of data across various pipelines using Scala.",
+        "Managed the setup of a Databricks environment and conducted an in-depth analysis of the performance, cost, and effort required for a potential migration of the most problematic export job from AWS EMR to Databricks."
+      ],
+      "achievements": []
+    },
+    {
+      "title": "Data Engineer",
+      "company": "Midas",
+      "start_date": "2021-11-01T00:00:00",
+      "end_date": "2022-09-01T00:00:00",
+      "description": [
+        "Architected and scaled mission-critical data infrastructure that supported 8x user growth (100K to 800K traders), implementing fault-tolerant ETL/ELT pipelines with Apache Airflow and Greenplum.",
+        "Developed and deployed a machine learning-based churn prediction model analyzing user behavior patterns, enabling proactive customer retention efforts.",
+        "Developed an enterprise-grade automated monitoring system integrating on-premises data quality checks with cloud-based alerting (Opsgenie and AWS SES).",
+        "Engineered scalable data integration solutions for multiple advertising platforms to support rapid user acquisition.",
+        "Single-handedly architected and implemented mission-critical integration with Emarsys omnichannel marketing platform under tight deadline."
+      ],
+      "achievements": []
+    },
+    {
+      "title": "Data Engineer / Data Scientist (Consultant)",
+      "company": "Sabanc\u0131Dx",
+      "start_date": "2019-06-01T00:00:00",
+      "end_date": "2021-11-01T00:00:00",
+      "description": [
+        "Engineered an end-to-end ML simulation framework for a professional services organization\u2019s demand forecasting.",
+        "Developed and deployed a PyTorch-based energy forecasting system achieving 82% prediction accuracy for national grid management.",
+        "Architected and deployed a hybrid cloud solution combining on-premises sensor data processing with Azure-hosted AI services.",
+        "Spearheaded development of a production-grade deep learning pipeline that optimized specific energy consumption of manufacturing equipment in real-time."
+      ],
+      "achievements": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.S. Applied Data Science",
+      "institution": "The University of Chicago",
+      "graduation_date": "2023-12-01T00:00:00",
+      "gpa": null,
+      "highlights": [
+        "Capstone Project: 'Keep It Simple AI' - A Language Accessibility Solution powered with AI",
+        "Architected and deployed a production-ready AI-driven document processing system leveraging fine-tuned Llama-2-7b model.",
+        "Engineered a production-ready CEFR classification system achieving 90% accuracy.",
+        "Implemented enterprise-grade MLOps infrastructure on Google Cloud Platform."
+      ]
+    },
+    {
+      "degree": "B.S. in Industrial Engineering",
+      "institution": "Sabanc\u0131 University",
+      "graduation_date": "2020-01-01T00:00:00",
+      "gpa": null,
+      "highlights": [
+        "Final dissertation: Predictive Maintenance \u2013 Invitation to IEEE conference"
+      ]
+    }
+  ],
+  "skills": [
+    "Large Language Models",
+    "PyTorch",
+    "Natural Language Processing",
+    "Predictive and Prescriptive Modeling",
+    "AWS",
+    "Azure",
+    "GCP",
+    "Docker",
+    "Jenkins",
+    "Kafka",
+    "Python",
+    "R",
+    "Scala",
+    "SQL",
+    "PySpark",
+    "Apache Airflow",
+    "Git",
+    "Flask"
+  ],
+  "certifications": [],
+  "achievements": [
+    "Winner, HealthGPT Competition - Selected for innovative fine-tuning of MedAlpaca model for medical document Q&A (University of Chicago)",
+    "IEEE Conference Invitation 2020 - Research presentation on Predictive Maintenance (Sabanc\u0131 University)"
+  ],
+  "publications": [],
+  "file_hash": "7e722681ec3f9c3c053679b1d5935141b657f2f7bac178f86e02852c14ca4f12"
+}
